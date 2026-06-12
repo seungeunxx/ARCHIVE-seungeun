@@ -1,0 +1,10 @@
+# 업로드 하지 않을 파일 적어두기
+# github pages - 무료로 제공하는 웹사이트 배포 서비스
+# deploy - github를 이용한 사이트 배포
+
+# 환경변수
+.env
+# 깃 HTML,CSS,JS폴더는 무시해!
+HTML/
+CSS/
+JS/

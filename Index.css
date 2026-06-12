@@ -1,0 +1,147 @@
+/* 기본초기화 */
+
+*{
+  /* 너비 계산 시 패딩 포함 */
+  box-sizing: border-box;
+}
+
+/* 스크롤 부드럽게 */
+html{
+  scroll-behavior: smooth;
+}
+
+body,h1,h2,h3,p,ul{
+  padding: 0;
+  margin: 0;
+}
+
+a{
+  text-decoration: none;
+}
+
+ul{
+  list-style: none;
+}
+
+button{
+  cursor: pointer;
+  background: none;
+}
+
+img{
+  display: block;
+}
+
+/* //////////////////////////////////////////////////////////////// */
+
+header{
+  /* 반응형 너비는 % 사용 */
+  width: 100%;
+}
+
+.메인메뉴-팝업{
+  width: 100%;
+
+  background-color: #2C352C;
+  color: #F1EFE9;
+
+  text-align: center;
+
+  padding: 15px 0;
+}
+
+.메인로고-메뉴들{
+  width: 1200px;
+  
+  padding: 20px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.메인로고-메뉴들 ul{
+  display: flex;
+  gap: 30px;
+}
+
+.메인상품들-메뉴부분{
+  margin: 20px 0;
+}
+
+.메인상품들-메뉴부분 h2{
+  font-size: 40px;
+  
+}
+
+.메인상품들-메뉴부분 ul{
+    display: flex;
+    gap: 30px;
+}
+
+.active {
+  border-bottom: 3px solid #3E4A3E;
+}
+
+.메인배너{
+  background-color: #ECE8DF;
+  height: 1000px;
+
+}
+
+/* 테스트  */
+.메인상품들{
+  padding: 10px;
+}
+
+.메인상품너비{
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.메인상품들 h3{
+  color:#9C9488;
+  font-size: 16px;
+}
+
+.메인상품들-메뉴부분{
+  width: 1200px;
+  display: flex;  
+  justify-content: space-between;
+
+}
+
+.메인상품들{
+  display: flex;
+}
+
+.상품한개{
+  flex:1;
+  height: 400px;
+}
+
+.상품한개 img{
+  width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
